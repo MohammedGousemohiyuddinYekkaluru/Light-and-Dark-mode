@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.light{
+    background-color: #FF44ED;
+}
+
+body.dark{
+    background-color: rgb(255, 128, 0);
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.container h1{
+    color: #fff;
+}
+
+.change-theme-btn.light{
+    padding: 8px 10px;
+    cursor: pointer;
+    background-color: #000;
+    color: #fff;
+}
+
+.change-theme-btn.dark{
+    padding: 8px 10px;
+    cursor: pointer;
+    background-color: #fff;
+    color: #000;
+}
